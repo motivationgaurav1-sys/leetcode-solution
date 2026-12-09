@@ -8,9 +8,5 @@ class Solution(object):
         ans=[]
         for i in range(n):
             ans.append(nums[i])
-            ans.append(nums[n+i])
-
-        return ans    
-            
-
-        
+            ans.append(nums[i+n])
+        return ans
